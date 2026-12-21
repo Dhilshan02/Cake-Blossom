@@ -9,3 +9,7 @@ orderBtn.addEventListener('click', function () {
 function goToMenu() {
     alert("Scrolling to Menu section...");
 }
+// Promo buttons click panna function
+function exploreOffer(offerName) {
+    alert("You clicked on: " + offerName + "! Redirecting to offers...");
+}
