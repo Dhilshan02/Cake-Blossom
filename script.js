@@ -13,3 +13,15 @@ function goToMenu() {
 function exploreOffer(offerName) {
     alert("You clicked on: " + offerName + "! Redirecting to offers...");
 }
+
+// Cart counter
+let cartCount = 0;
+
+function addToCart(productName, price) {
+    cartCount++;
+    alert(productName + " ($" + price + ") added to cart! Total items: " + cartCount);
+}
+
+function viewAll() {
+    alert("Showing all bakery products!");
+}
