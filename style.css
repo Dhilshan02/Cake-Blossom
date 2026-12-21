@@ -110,7 +110,8 @@ body {
     width: 100%;
     max-width: 380px;
     display: block;
-    border-radius: 20px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 /* --- FEATURES BAR DESIGN --- */
@@ -164,12 +165,58 @@ body {
 .promo-card {
     flex: 1;
     min-width: 300px;
+    height: 220px;
+    /* Card height-a inge fixed-aa vachirukkom (perisaagaathu) */
     border-radius: 20px;
     padding: 35px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    position: relative;
+    /* Image-a box kulla hold panna */
     overflow: hidden;
+    /* Box-a thaandi veliya pogama cut pannum */
+}
+
+.promo-content {
+    position: relative;
+    z-index: 2;
+    /* Text eppovum image-ku mela theriya */
+    max-width: 55%;
+}
+
+/* Promo Images */
+.promo-img {
+    position: absolute;
+    right: -10px;
+    /* Right side corner-ku kondu vara */
+    bottom: -10px;
+    /* Keela konjam irakka */
+    z-index: 1;
+}
+
+/* Cookies PNG-a mattum big-aa & center-la align panna */
+.promo-purple .promo-img {
+    right: -15px;
+    /* Right edge-ku kondu vara */
+    bottom: auto;
+    /* Keezhe poratha stop pannum */
+    top: 50%;
+    /* Exact-aa center-ku kondu varum */
+    transform: translateY(-50%);
+}
+
+.promo-purple .promo-img img {
+    width: 280px;
+    /* Cookies size perisaakka (venum na 300px podunga) */
+}
+
+.promo-img img {
+    width: 240px;
+    /* Card perisaagaama image mattum perisaagum */
+    height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 /* Left Card (Purple) */
@@ -205,6 +252,22 @@ body {
     color: #333;
 }
 
+/* Chocolate Pastry PNG-a exact center-la align panna */
+.promo-pink .promo-img {
+    right: 5px;
+    /* Right edge-la neat space vachi align pannum */
+    bottom: 10px;
+    /* Keezhe poratha stop pannum */
+    top: 30%;
+    /* Exact-aa center-ku kondu varum */
+    transform: translateY(-50%);
+}
+
+.promo-pink .promo-img img {
+    width: 200px;
+    /* Pastry size (perisa venum na 250px, chinna venum na 210px podunga) */
+}
+
 .deal-tag {
     font-size: 14px;
     font-weight: 600;
@@ -224,12 +287,18 @@ body {
     font-weight: 500;
 }
 
-/* Promo Images */
+
+.promo-img {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
 .promo-img img {
-    width: 170px;
+    width: 260px;
     height: auto;
-    border-radius: 12px;
-    object-fit: cover;
+    object-fit: contain;
+    transform: scale(1.1);
 }
 
 /* Promo Buttons */
