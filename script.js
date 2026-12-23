@@ -138,3 +138,30 @@ function filterProducts() {
 function openBlog(title) {
     alert("Opening article: " + title);
 }
+
+// ===== PART 11: MOBILE HAMBURGER MENU =====
+function toggleMobileMenu() {
+    const navLinks = document.getElementById("navLinks");
+    const menuBtn = document.getElementById("menuToggle");
+
+    if (!navLinks) return;
+
+    navLinks.classList.toggle("active");
+
+    // Change icon between ☰ and ✕
+    if (menuBtn) {
+        menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+    }
+}
+
+// Auto-close mobile menu when a link is clicked
+document.querySelectorAll("#navLinks a").forEach(link => {
+    link.addEventListener("click", () => {
+        const navLinks = document.getElementById("navLinks");
+        const menuBtn = document.getElementById("menuToggle");
+        if (navLinks && navLinks.classList.contains("active")) {
+            navLinks.classList.remove("active");
+            if (menuBtn) menuBtn.textContent = "☰";
+        }
+    });
+});
