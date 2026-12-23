@@ -122,6 +122,17 @@
             <h2>Our Bestsellers</h2>
             <button class="btn-primary" onclick="viewAll()">View All</button>
         </div>
+        <!-- ===== PART 7: SEARCH & CATEGORY FILTER ===== -->
+        <div class="menu-controls">
+            <input type="text" id="searchInput" placeholder="Search cakes, cupcakes, brownies..."
+                onkeyup="filterProducts()">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="setCategory('all', this)">All</button>
+                <button class="filter-btn" onclick="setCategory('cupcake', this)">Cupcakes</button>
+                <button class="filter-btn" onclick="setCategory('cake', this)">Cakes</button>
+                <button class="filter-btn" onclick="setCategory('pastry', this)">Brownies & Doughnuts</button>
+            </div>
+        </div>
 
         <div class="product-grid">
             <div class="product-card">

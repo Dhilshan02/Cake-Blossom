@@ -778,3 +778,57 @@ body {
     padding: 12px;
     font-size: 15px;
 }
+
+/* --- PART 7: SEARCH & CATEGORY FILTER --- */
+.menu-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 220px;
+    max-width: 340px;
+    padding: 10px 16px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+#searchInput:focus {
+    border-color: #6c4ab6;
+    box-shadow: 0 0 0 3px rgba(108, 74, 182, 0.12);
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    background: #f4effc;
+    color: #5a38a3;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover {
+    background: #e6dcf7;
+}
+
+.filter-btn.active {
+    background: #6c4ab6;
+    color: #ffffff;
+}

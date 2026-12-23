@@ -99,3 +99,37 @@ function viewAll() {
 function learnMore() {
     alert("Thank you for your interest! Read more about our baking journey.");
 }
+
+// ===== PART 7: SEARCH & CATEGORY FILTER =====
+let currentCategory = "all";
+
+function setCategory(category, btnElement) {
+    currentCategory = category;
+
+    // Active button color maathurathuku
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("active");
+    });
+    btnElement.classList.add("active");
+
+    filterProducts();
+}
+
+function filterProducts() {
+    const searchText = document.getElementById("searchInput").value.toLowerCase();
+    const cards = document.querySelectorAll(".product-card");
+
+    cards.forEach(card => {
+        const title = card.querySelector("h3").textContent.toLowerCase();
+        const category = card.getAttribute("data-category") || "all";
+
+        const matchesSearch = title.includes(searchText);
+        const matchesCategory = (currentCategory === "all" || category === currentCategory);
+
+        if (matchesSearch && matchesCategory) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+}
