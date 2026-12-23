@@ -1020,3 +1020,90 @@ body {
     font-size: 12px;
     color: #888;
 }
+
+/* --- PART 10: FINAL CTA BANNER --- */
+.cta-banner {
+    margin: 40px 8% 70px;
+    padding: 45px 60px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #6c4ab6 0%, #8d72e1 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    box-shadow: 0 12px 30px rgba(108, 74, 182, 0.22);
+    overflow: hidden;
+    position: relative;
+}
+
+.cta-heart {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.25);
+    pointer-events: none;
+    /* Button click pannும்போது thadukkama irukka */
+    user-select: none;
+    line-height: 1;
+}
+
+.cta-heart.h1 {
+    top: 22px;
+    left: 44%;
+    font-size: 48px;
+    transform: rotate(18deg);
+}
+
+.cta-heart.h2 {
+    bottom: 24px;
+    left: 48%;
+    font-size: 28px;
+    color: rgba(255, 192, 203, 0.45);
+    /* Soft pink heart */
+    transform: rotate(-15deg);
+}
+
+.cta-heart.h3 {
+    top: 30px;
+    right: 32%;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.35);
+    transform: rotate(12deg);
+}
+
+.cta-content {
+    max-width: 500px;
+}
+
+.cta-content h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.cta-content p {
+    font-size: 16px;
+    opacity: 0.92;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.cta-image img {
+    width: 340px;
+    /* 240px-la irunthu perusa maathirukom */
+    max-width: 100%;
+    filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.25));
+}
+
+
+@media (max-width: 768px) {
+    .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 24px;
+        margin: 30px 5% 50px;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+    }
+}
