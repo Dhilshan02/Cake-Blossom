@@ -240,6 +240,42 @@
             <button class="btn-primary checkout-btn" onclick="checkout()">Checkout Now</button>
         </div>
     </div>
+
+    <!-- ===== PART 6: CHECKOUT ORDER MODAL ===== -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Complete Your Order</h3>
+                <button class="close-modal" onclick="closeCheckout()">✖</button>
+            </div>
+            <form id="orderForm" onsubmit="placeOrder(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="custName" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="custPhone" placeholder="07X XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address</label>
+                    <textarea id="custAddress" rows="2" placeholder="Enter full address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <select id="payMethod">
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="Card Payment">Card Payment</option>
+                    </select>
+                </div>
+                <div class="modal-total">
+                    <span>Total Amount:</span>
+                    <span id="modalTotalAmount">$0.00</span>
+                </div>
+                <button type="submit" class="btn-primary submit-order-btn">Confirm Order</button>
+            </form>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 

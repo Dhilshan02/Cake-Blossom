@@ -1,10 +1,3 @@
-// Order Now button click 
-const orderBtn = document.getElementById('orderBtn');
-
-orderBtn.addEventListener('click', function () {
-    alert("Welcome to Anti Bakery! Our menu is coming soon.");
-});
-
 // Hero section buttons
 function goToMenu() {
     alert("Scrolling to Menu section...");
@@ -65,15 +58,34 @@ function updateCartUI() {
     `).join("");
 }
 
+// ===== CHECKOUT MODAL FUNCTIONS =====
 function checkout() {
     if (cart.length === 0) {
         alert("Your cart is empty! Please add a cake first.");
         return;
     }
-    alert("Order placed successfully! Thank you for ordering from Anti Bakery.");
+    const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+    document.getElementById("modalTotalAmount").textContent = "$" + totalPrice.toFixed(2);
+    toggleCart(); // Cart drawer-a close pannum
+    document.getElementById("checkoutModal").classList.add("active"); // Modal-a open pannum
+}
+
+function closeCheckout() {
+    document.getElementById("checkoutModal").classList.remove("active");
+}
+
+function placeOrder(event) {
+    event.preventDefault(); // Page refresh aaguratha thadukkum
+    const name = document.getElementById("custName").value;
+    const payMethod = document.getElementById("payMethod").value;
+
+    alert(`Thank you, ${name}! Your order (${payMethod}) has been placed successfully.`);
+
+    // Cart & form-a reset pannum
     cart = [];
     updateCartUI();
-    toggleCart();
+    document.getElementById("orderForm").reset();
+    closeCheckout();
 }
 
 function scrollToMenu() {
