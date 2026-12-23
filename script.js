@@ -1,13 +1,10 @@
-// Hero section buttons
 function goToMenu() {
     alert("Scrolling to Menu section...");
 }
-// Promo buttons click panna function
 function exploreOffer(offerName) {
     alert("You clicked on: " + offerName + "! Redirecting to offers...");
 }
 
-// ===== REAL SHOPPING CART =====
 let cart = [];
 
 function toggleCart() {
@@ -23,7 +20,7 @@ function addToCart(productName, price) {
         cart.push({ name: productName, price: price, qty: 1 });
     }
     updateCartUI();
-    toggleCart(); // Item add panna odane cart open aagum
+    toggleCart();
 }
 
 function removeFromCart(index) {
@@ -58,7 +55,6 @@ function updateCartUI() {
     `).join("");
 }
 
-// ===== CHECKOUT MODAL FUNCTIONS =====
 function checkout() {
     if (cart.length === 0) {
         alert("Your cart is empty! Please add a cake first.");
@@ -66,8 +62,8 @@ function checkout() {
     }
     const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
     document.getElementById("modalTotalAmount").textContent = "$" + totalPrice.toFixed(2);
-    toggleCart(); // Cart drawer-a close pannum
-    document.getElementById("checkoutModal").classList.add("active"); // Modal-a open pannum
+    toggleCart();
+    document.getElementById("checkoutModal").classList.add("active");
 }
 
 function closeCheckout() {
@@ -75,13 +71,12 @@ function closeCheckout() {
 }
 
 function placeOrder(event) {
-    event.preventDefault(); // Page refresh aaguratha thadukkum
+    event.preventDefault();
     const name = document.getElementById("custName").value;
     const payMethod = document.getElementById("payMethod").value;
 
     alert(`Thank you, ${name}! Your order (${payMethod}) has been placed successfully.`);
 
-    // Cart & form-a reset pannum
     cart = [];
     updateCartUI();
     document.getElementById("orderForm").reset();
@@ -95,18 +90,15 @@ function viewAll() {
     alert("Showing all bakery products!");
 }
 
-// About Us button function
 function learnMore() {
     alert("Thank you for your interest! Read more about our baking journey.");
 }
 
-// ===== PART 7: SEARCH & CATEGORY FILTER =====
 let currentCategory = "all";
 
 function setCategory(category, btnElement) {
     currentCategory = category;
 
-    // Active button color maathurathuku
     document.querySelectorAll(".filter-btn").forEach(btn => {
         btn.classList.remove("active");
     });
@@ -134,12 +126,10 @@ function filterProducts() {
     });
 }
 
-// ===== PART 8: BLOG SECTION =====
 function openBlog(title) {
     alert("Opening article: " + title);
 }
 
-// ===== PART 11: MOBILE HAMBURGER MENU =====
 function toggleMobileMenu() {
     const navLinks = document.getElementById("navLinks");
     const menuBtn = document.getElementById("menuToggle");
@@ -148,13 +138,11 @@ function toggleMobileMenu() {
 
     navLinks.classList.toggle("active");
 
-    // Change icon between ☰ and ✕
     if (menuBtn) {
         menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
     }
 }
 
-// Auto-close mobile menu when a link is clicked
 document.querySelectorAll("#navLinks a").forEach(link => {
     link.addEventListener("click", () => {
         const navLinks = document.getElementById("navLinks");
@@ -166,14 +154,12 @@ document.querySelectorAll("#navLinks a").forEach(link => {
     });
 });
 
-// ===== PART 12: SCROLL & FILTER FROM CRAVING CARDS =====
 function scrollToCategory(category) {
     const menuSection = document.getElementById("menu");
     if (menuSection) {
         menuSection.scrollIntoView({ behavior: "smooth" });
     }
 
-    // Trigger matching filter button if present
     const targetBtn = document.querySelector(`.filter-btn[onclick*="'${category}'"]`);
     if (targetBtn) {
         setCategory(category, targetBtn);
