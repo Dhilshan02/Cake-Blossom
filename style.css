@@ -1395,3 +1395,71 @@ body {
         gap: 18px;
     }
 }
+
+/* --- 200+ HAPPY CUSTOMERS BADGE --- */
+.happy-customers {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.avatar-group {
+    display: flex;
+    align-items: center;
+}
+
+.avatar-group .avatar,
+.avatar-group img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 2.5px solid #ffffff;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: -12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.avatar-group .avatar:first-child,
+.avatar-group img:first-child {
+    margin-left: 0;
+}
+
+.happy-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.happy-text strong {
+    font-size: 16px;
+    color: #222222;
+    font-weight: 800;
+}
+
+.happy-text span {
+    font-size: 13px;
+    color: #666666;
+}
+
+@media (max-width: 768px) {
+    .happy-customers {
+        justify-content: center;
+    }
+}
+
+.hero-image {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+.hero-image .happy-customers {
+    margin-top: 18px !important;
+}
