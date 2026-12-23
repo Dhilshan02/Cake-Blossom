@@ -33,9 +33,26 @@
         <button class="menu-toggle" id="menuToggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">☰</button>
 
         <div class="nav-actions">
-            <button class="cart-nav-btn" onclick="toggleCart()">
-                🛒 <span id="cart-badge">0</span>
+            <!-- Account Icon -->
+            <button class="nav-icon-btn" aria-label="Account" onclick="alert('Account / Login coming soon!')">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
             </button>
+
+            <!-- Shopping Bag Icon with Badge -->
+            <button class="nav-icon-btn cart-icon-btn" aria-label="Cart" onclick="toggleCart()">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </button>
+
             <button class="btn-primary" onclick="scrollToMenu()">Order Now</button>
         </div>
     </header>
@@ -57,10 +74,10 @@
 
             <div class="happy-customers">
                 <div class="avatar-group">
-                    <span class="avatar" style="background: #f59e0b;">A</span>
-                    <span class="avatar" style="background: #ec4899;">K</span>
-                    <span class="avatar" style="background: #8b5cf6;">N</span>
-                    <span class="avatar" style="background: #10b981;">S</span>
+                    <img src="images/user1.jpg" alt="Customer 1">
+                    <img src="images/user2.jpg" alt="Customer 2">
+                    <img src="images/user3.jpg" alt="Customer 3">
+                    <img src="images/user4.jpg" alt="Customer 4">
                 </div>
                 <div class="happy-text">
                     <strong>200+</strong>
@@ -303,52 +320,45 @@
 
 
 
-    <!-- ===== PART 9: TESTIMONIALS SECTION ===== -->
+    <!-- ===== WHAT OUR CUSTOMERS SAY ===== -->
     <section class="testimonials-section" id="reviews">
-        <div class="testimonials-header">
-            <span class="section-tag">Testimonials</span>
-            <h2>What Our Customers Say</h2>
-            <p>Real stories from people who celebrate their sweet moments with Anti Bakery.</p>
-        </div>
+        <h2>What Our Customers Say</h2>
 
         <div class="testimonials-grid">
+            <!-- Review 1 -->
             <div class="review-card">
-                <div class="stars">★★★★★</div>
-                <p class="review-text">"The Chocolate Cupcakes are unreal! So soft and not overly sweet. My whole family
-                    finished the box in ten minutes."</p>
-                <div class="reviewer">
-                    <div class="reviewer-avatar">A</div>
-                    <div>
-                        <h4>Aisha Rahman</h4>
-                        <span>Verified Customer</span>
+                <div class="review-top">
+                    <img src="images/user1.jpg" alt="jhon" class="review-photo">
+                    <div class="review-content">
+                        <p>"Anti never disappoints! The cupcakes are always soft, delicious & beautiful."</p>
+                        <span class="review-name">—jhon</span>
                     </div>
                 </div>
+                <div class="review-stars">★★★★★</div>
             </div>
 
+            <!-- Review 2 -->
             <div class="review-card">
-                <div class="stars">★★★★★</div>
-                <p class="review-text">"Ordered a Berry Cheesecake for my sister's birthday. It arrived fresh, looked
-                    gorgeous, and tasted even better."</p>
-                <div class="reviewer">
-                    <div class="reviewer-avatar">K</div>
-                    <div>
-                        <h4>Kasun Perera</h4>
-                        <span>Verified Customer</span>
+                <div class="review-top">
+                    <img src="images/user2.jpg" alt="natasha" class="review-photo">
+                    <div class="review-content">
+                        <p>"The best bakery in town! Always my go-to for every birthday & celebration."</p>
+                        <span class="review-name">—natasha</span>
                     </div>
                 </div>
+                <div class="review-stars">★★★★★</div>
             </div>
 
+            <!-- Review 3 -->
             <div class="review-card">
-                <div class="stars">★★★★★</div>
-                <p class="review-text">"Fast delivery and hygienic packaging every single time. Their Chocolate Brownie
-                    is definitely my weekend favorite."</p>
-                <div class="reviewer">
-                    <div class="reviewer-avatar">N</div>
-                    <div>
-                        <h4>Nithya Kumar</h4>
-                        <span>Verified Customer</span>
+                <div class="review-top">
+                    <img src="images/user3.jpg" alt="kamal" class="review-photo">
+                    <div class="review-content">
+                        <p>"Amazing taste and fantastic service! Fast delivery & highly recommended."</p>
+                        <span class="review-name">—kamal </span>
                     </div>
                 </div>
+                <div class="review-stars">★★★★★</div>
             </div>
         </div>
     </section>
