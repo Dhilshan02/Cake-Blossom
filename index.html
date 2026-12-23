@@ -29,10 +29,12 @@
         </nav>
 
         <div class="nav-actions">
-            <button class="btn-primary" id="orderBtn">Order Now</button>
+            <button class="cart-nav-btn" onclick="toggleCart()">
+                🛒 <span id="cart-badge">0</span>
+            </button>
+            <button class="btn-primary" onclick="scrollToMenu()">Order Now</button>
         </div>
     </header>
-
     <section class="hero" id="home">
         <div class="hero-text">
             <h1>Baked with <br><span>Love,</span> <br>Made for <br><span class="highlight">You!</span></h1>
@@ -172,7 +174,8 @@
         <div class="about-text">
             <span class="about-tag">About Us</span>
             <h2>The Heart Behind <br>Every Bake</h2>
-            <p>At Anti, we believe that the best moments in life are shared. Our mission is to create baked goods that
+            <p>At Anti, we believe that the best moments in life are shared. Our mission is to create baked
+                goods that
                 bring people together and make every moment special.</p>
             <button class="btn-primary" onclick="learnMore()">Learn More About Us</button>
         </div>
@@ -218,6 +221,25 @@
             <p>&copy; 2026 Anti Bakery. Baked with Love.</p>
         </div>
     </footer>
+
+    <!-- ===== PART 5: SLIDE-OUT SHOPPING CART ===== -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="toggleCart()">✖</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn-primary checkout-btn" onclick="checkout()">Checkout Now</button>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 
