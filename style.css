@@ -1148,3 +1148,101 @@ body {
         position: relative;
     }
 }
+
+/* --- PART 12: CRAFTED FOR EVERY CRAVING --- */
+.craving-section {
+    padding: 70px 8%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.craving-left {
+    flex: 1;
+    max-width: 540px;
+}
+
+.craving-left h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.craving-left p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 28px;
+}
+
+.craving-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.craving-card {
+    background: #faf9fc;
+    border: 1px solid #efeaf8;
+    border-radius: 14px;
+    padding: 14px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.craving-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(108, 74, 182, 0.1);
+}
+
+.craving-card img {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.craving-card span {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.craving-btn {
+    padding: 12px 28px;
+}
+
+.craving-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.craving-right img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .craving-section {
+        flex-direction: column;
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    .craving-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .craving-right {
+        justify-content: center;
+    }
+}

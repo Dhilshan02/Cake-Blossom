@@ -165,3 +165,17 @@ document.querySelectorAll("#navLinks a").forEach(link => {
         }
     });
 });
+
+// ===== PART 12: SCROLL & FILTER FROM CRAVING CARDS =====
+function scrollToCategory(category) {
+    const menuSection = document.getElementById("menu");
+    if (menuSection) {
+        menuSection.scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Trigger matching filter button if present
+    const targetBtn = document.querySelector(`.filter-btn[onclick*="'${category}'"]`);
+    if (targetBtn) {
+        setCategory(category, targetBtn);
+    }
+}

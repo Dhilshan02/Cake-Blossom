@@ -130,12 +130,8 @@
         <div class="menu-controls">
             <input type="text" id="searchInput" placeholder="Search cakes, cupcakes, brownies..."
                 onkeyup="filterProducts()">
-            <div class="filter-buttons">
-                <button class="filter-btn active" onclick="setCategory('all', this)">All</button>
-                <button class="filter-btn" onclick="setCategory('cupcake', this)">Cupcakes</button>
-                <button class="filter-btn" onclick="setCategory('cake', this)">Cakes</button>
-                <button class="filter-btn" onclick="setCategory('pastry', this)">Brownies & Doughnuts</button>
-            </div>
+        </div>
+
         </div>
 
         <div class="product-grid">
@@ -272,6 +268,47 @@
                         More →</button>
                 </div>
             </article>
+        </div>
+    </section>
+
+    <!-- ===== PART 12: CRAFTED FOR EVERY CRAVING ===== -->
+    <section class="craving-section">
+        <div class="craving-left">
+            <h2>Crafted for Every Craving</h2>
+            <p>Explore our wide range of freshly baked goodies made just for you.</p>
+
+            <div class="craving-grid">
+                <div class="craving-card" onclick="scrollToCategory('cake')">
+                    <img src="images/hero-cake.png" alt="Cakes">
+                    <span>Cakes</span>
+                </div>
+                <div class="craving-card" onclick="scrollToCategory('pastry')">
+                    <img src="images/pastry.png" alt="Pastries">
+                    <span>Pastries</span>
+                </div>
+                <div class="craving-card" onclick="scrollToCategory('cupcake')">
+                    <img src="images/cup-cake.jpg" alt="Cupcakes">
+                    <span>Cupcakes</span>
+                </div>
+                <div class="craving-card" onclick="scrollToCategory('all')">
+                    <img src="images/cookies.png" alt="Cookies">
+                    <span>Cookies</span>
+                </div>
+                <div class="craving-card" onclick="scrollToCategory('pastry')">
+                    <img src="images/brownie.jpg" alt="Brownies">
+                    <span>Brownies</span>
+                </div>
+                <div class="craving-card" onclick="scrollToCategory('pastry')">
+                    <img src="images/doughnut.jpg" alt="Doughnuts">
+                    <span>Doughnuts</span>
+                </div>
+            </div>
+
+            <button class="btn-primary craving-btn" onclick="scrollToMenu()">View Full Menu</button>
+        </div>
+
+        <div class="craving-right">
+            <img src="images/cake-deco.jpg" alt="Anti Bakery Baker">
         </div>
     </section>
 
