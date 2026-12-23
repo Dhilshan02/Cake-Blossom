@@ -25,3 +25,8 @@ function addToCart(productName, price) {
 function viewAll() {
     alert("Showing all bakery products!");
 }
+
+// About Us button function
+function learnMore() {
+    alert("Thank you for your interest! Read more about our baking journey.");
+}
