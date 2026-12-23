@@ -133,3 +133,8 @@ function filterProducts() {
         }
     });
 }
+
+// ===== PART 8: BLOG SECTION =====
+function openBlog(title) {
+    alert("Opening article: " + title);
+}
